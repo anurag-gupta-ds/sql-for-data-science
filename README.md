@@ -36,10 +36,11 @@ The objective of this repository is to develop practical skills in querying data
 | 24 | [⚡ triggers-sql](./practice-files/triggers-sql.sql) | Triggers, AFTER INSERT Events |
 
 ## 🏗️ Project
-| # | Project | Status |
-|---|---------|--------|
-| 1 | [🏥 Hospital Management System (CRUD + Basic Analysis)](./sql-projects/hospital-management-system/) | DONE |
-| 2 | [🍣 Danny's Diner (Joins, Window Functions, CASE Logic)](./sql-projects/danny-diner-sql-analysis/) | DONE |
+| # | Project | 
+|---|---------|
+| 1 | [🏥 Hospital Management System (CRUD + Basic Analysis)](./sql-projects/hospital-management-system/) | 
+| 2 | [🍣 Danny's Diner (Joins, Window Functions, CASE Logic)](./sql-projects/danny-diner-sql-analysis/) |
+| 3 | [📚 Library Management System (CRUD, Joins, Subqueries, Advance Analysis)](./sql-projects/library-management-system/) |
 
 ## 🎯 Goals
 
